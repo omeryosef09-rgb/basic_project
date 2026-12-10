@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "225561448710",
+    "project_id": "glowup-2277e",
+    "storage_bucket": "glowup-2277e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:225561448710:android:5172c496e4579beeab8e87",
+        "android_client_info": {
+          "package_name": "com.example.basic_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApSxJhFYrw2Skcb50JJMhFFoh0C1C8L5s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
