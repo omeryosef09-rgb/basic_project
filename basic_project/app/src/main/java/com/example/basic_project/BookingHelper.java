@@ -12,7 +12,6 @@ import com.google.firebase.database.Transaction;
 
 public class BookingHelper {
 
-    // מנסה להזמין שעה מסוימת ומונע מצב של שתי לקוחות על אותה שעה
     public static void bookSlotSafely(String businessId, String date, String slotKey,
                                       String clientId, TextView statusView) {
 
@@ -33,7 +32,6 @@ public class BookingHelper {
                     return Transaction.abort();
                 }
 
-                // השעה פנויה – נועלים אותה על שם הלקוחה הנוכחית
                 currentData.child("status").setValue("booked");
                 currentData.child("bookedBy").setValue(clientId);
                 return Transaction.success(currentData);

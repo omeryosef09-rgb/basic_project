@@ -31,12 +31,9 @@ public class MapFragment extends Fragment implements OnMapReadyCallback {
 
     @Override
     public void onMapReady(@NonNull GoogleMap googleMap) {
-        // קואורדינטות לדוגמה (באר שבע) והצבת סיכה של עסק
-        LatLng sampleBusiness = new LatLng(31.2518, 34.7913);
-        googleMap.addMarker(new MarkerOptions()
-                .position(sampleBusiness)
-                .title("Glow Beauty"));
-        googleMap.moveCamera(CameraUpdateFactory.newLatLngZoom(sampleBusiness, 14f));
+        LatLng salonLocation = new LatLng(31.2518, 34.7913);
+        googleMap.addMarker(new MarkerOptions().position(salonLocation).title("GlowUp"));
+        googleMap.moveCamera(CameraUpdateFactory.newLatLngZoom(salonLocation, 14f));
     }
 
     @Override
@@ -55,5 +52,17 @@ public class MapFragment extends Fragment implements OnMapReadyCallback {
     public void onDestroy() {
         super.onDestroy();
         if (mapView != null) mapView.onDestroy();
+    }
+
+    @Override
+    public void onLowMemory() {
+        super.onLowMemory();
+        if (mapView != null) mapView.onLowMemory();
+    }
+
+    @Override
+    public void onSaveInstanceState(@NonNull Bundle outState) {
+        super.onSaveInstanceState(outState);
+        if (mapView != null) mapView.onSaveInstanceState(outState);
     }
 }
